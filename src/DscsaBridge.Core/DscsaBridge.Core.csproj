@@ -1,0 +1,9 @@
+<Project Sdk="Microsoft.NET.Sdk">
+
+  <!-- No NuGet dependencies: only the .NET base class library. -->
+  <PropertyGroup>
+    <RootNamespace>DscsaBridge</RootNamespace>
+    <Description>Parses X12 810/856, writes 997 acknowledgments, reads and writes EPCIS 1.2, and reconciles them for DSCSA receiving.</Description>
+  </PropertyGroup>
+
+</Project>

@@ -1,0 +1,35 @@
+{
+  "version": "0.2.0",
+  "configurations": [
+    {
+      "name": "Reconcile clean sample",
+      "type": "coreclr",
+      "request": "launch",
+      "preLaunchTask": "build",
+      "program": "${workspaceFolder}/src/DscsaBridge.Cli/bin/Debug/net10.0/dscsa-bridge.dll",
+      "args": [
+        "reconcile",
+        "--invoice", "samples/clean/invoice-810.edi",
+        "--asn", "samples/clean/ship-notice-856.edi",
+        "--epcis", "samples/clean/shipment-epcis.xml"
+      ],
+      "cwd": "${workspaceFolder}",
+      "console": "integratedTerminal"
+    },
+    {
+      "name": "Reconcile discrepancy sample",
+      "type": "coreclr",
+      "request": "launch",
+      "preLaunchTask": "build",
+      "program": "${workspaceFolder}/src/DscsaBridge.Cli/bin/Debug/net10.0/dscsa-bridge.dll",
+      "args": [
+        "reconcile",
+        "--invoice", "samples/discrepancies/invoice-810.edi",
+        "--asn", "samples/discrepancies/ship-notice-856.edi",
+        "--epcis", "samples/discrepancies/shipment-epcis.xml"
+      ],
+      "cwd": "${workspaceFolder}",
+      "console": "integratedTerminal"
+    }
+  ]
+}

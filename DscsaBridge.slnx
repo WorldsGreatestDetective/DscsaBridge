@@ -1,0 +1,16 @@
+<Solution>
+  <Folder Name="/src/">
+    <Project Path="src/DscsaBridge.Core/DscsaBridge.Core.csproj" />
+    <Project Path="src/DscsaBridge.Inventory/DscsaBridge.Inventory.csproj" />
+    <Project Path="src/DscsaBridge.Cli/DscsaBridge.Cli.csproj" />
+  </Folder>
+  <Folder Name="/tests/">
+    <Project Path="tests/DscsaBridge.Tests/DscsaBridge.Tests.csproj" />
+  </Folder>
+  <Folder Name="/Solution Items/">
+    <File Path="README.md" />
+    <File Path="Directory.Build.props" />
+    <File Path="global.json" />
+    <File Path=".github/workflows/build.yml" />
+  </Folder>
+</Solution>

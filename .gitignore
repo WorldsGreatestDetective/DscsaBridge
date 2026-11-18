@@ -1,0 +1,23 @@
+# Build output
+bin/
+obj/
+artifacts/
+TestResults/
+*.trx
+
+# IDEs
+.vs/
+.idea/
+*.user
+*.suo
+*.swp
+
+# Databases and files created by the demo
+*.db
+*.db-shm
+*.db-wal
+out/
+
+# OS
+.DS_Store
+Thumbs.db

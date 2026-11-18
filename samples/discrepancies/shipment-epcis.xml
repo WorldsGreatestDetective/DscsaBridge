@@ -1,0 +1,139 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- Made-up demo data. Product codes, serial numbers and GLNs are fictional. -->
+<epcis:EPCISDocument xmlns:epcis="urn:epcglobal:epcis:xsd:1" xmlns:cbvmda="urn:epcglobal:cbv:mda"
+                     schemaVersion="1.2" creationDate="2026-11-10T09:15:00.000-05:00">
+  <EPCISHeader>
+    <extension>
+      <EPCISMasterData>
+        <VocabularyList>
+          <Vocabulary type="urn:epcglobal:epcis:vtype:EPCClass">
+            <VocabularyElementList>
+              <VocabularyElement id="urn:epc:idpat:sgtin:0399999.010101.*">
+                <attribute id="urn:epcglobal:cbv:mda#additionalTradeItemIdentification">99999010101</attribute>
+                <attribute id="urn:epcglobal:cbv:mda#additionalTradeItemIdentificationTypeCode">FDA_NDC_11</attribute>
+                <attribute id="urn:epcglobal:cbv:mda#regulatedProductName">Amoxicillin</attribute>
+                <attribute id="urn:epcglobal:cbv:mda#strengthDescription">500 mg</attribute>
+                <attribute id="urn:epcglobal:cbv:mda#dosageFormType">CAPSULE</attribute>
+                <attribute id="urn:epcglobal:cbv:mda#netContentDescription">100 count</attribute>
+                <attribute id="urn:epcglobal:cbv:mda#manufacturerOfTradeItemPartyName">Example Pharma Labs</attribute>
+              </VocabularyElement>
+              <VocabularyElement id="urn:epc:idpat:sgtin:0399999.002029.*">
+                <attribute id="urn:epcglobal:cbv:mda#additionalTradeItemIdentification">99999020209</attribute>
+                <attribute id="urn:epcglobal:cbv:mda#additionalTradeItemIdentificationTypeCode">FDA_NDC_11</attribute>
+                <attribute id="urn:epcglobal:cbv:mda#regulatedProductName">Lisinopril</attribute>
+                <attribute id="urn:epcglobal:cbv:mda#strengthDescription">10 mg</attribute>
+                <attribute id="urn:epcglobal:cbv:mda#dosageFormType">TABLET</attribute>
+                <attribute id="urn:epcglobal:cbv:mda#netContentDescription">90 count</attribute>
+                <attribute id="urn:epcglobal:cbv:mda#manufacturerOfTradeItemPartyName">Example Pharma Labs</attribute>
+              </VocabularyElement>
+            </VocabularyElementList>
+          </Vocabulary>
+        </VocabularyList>
+      </EPCISMasterData>
+    </extension>
+  </EPCISHeader>
+  <EPCISBody>
+    <EventList>
+      <ObjectEvent>
+        <eventTime>2026-10-01T08:00:00.000-04:00</eventTime>
+        <eventTimeZoneOffset>-04:00</eventTimeZoneOffset>
+        <epcList>
+          <epc>urn:epc:id:sgtin:0399999.010101.A20001</epc>
+          <epc>urn:epc:id:sgtin:0399999.010101.A20002</epc>
+          <epc>urn:epc:id:sgtin:0399999.010101.A20003</epc>
+        </epcList>
+        <action>ADD</action>
+        <bizStep>urn:epcglobal:cbv:bizstep:commissioning</bizStep>
+        <disposition>urn:epcglobal:cbv:disp:active</disposition>
+        <readPoint><id>urn:epc:id:sgln:0614141.00001.0</id></readPoint>
+        <extension>
+          <ilmd>
+            <cbvmda:lotNumber>LOTA9</cbvmda:lotNumber>
+            <cbvmda:itemExpirationDate>2028-06-30</cbvmda:itemExpirationDate>
+          </ilmd>
+        </extension>
+      </ObjectEvent>
+      <ObjectEvent>
+        <eventTime>2026-10-01T08:00:00.000-04:00</eventTime>
+        <eventTimeZoneOffset>-04:00</eventTimeZoneOffset>
+        <epcList>
+          <epc>urn:epc:id:sgtin:0399999.002029.B20001</epc>
+          <epc>urn:epc:id:sgtin:0399999.002029.B20002</epc>
+          <epc>urn:epc:id:sgtin:0399999.002029.B20003</epc>
+          <epc>urn:epc:id:sgtin:0399999.002029.B20004</epc>
+        </epcList>
+        <action>ADD</action>
+        <bizStep>urn:epcglobal:cbv:bizstep:commissioning</bizStep>
+        <disposition>urn:epcglobal:cbv:disp:active</disposition>
+        <readPoint><id>urn:epc:id:sgln:0614141.00001.0</id></readPoint>
+        <extension>
+          <ilmd>
+            <cbvmda:lotNumber>LOTB7</cbvmda:lotNumber>
+            <cbvmda:itemExpirationDate>2027-11-30</cbvmda:itemExpirationDate>
+          </ilmd>
+        </extension>
+      </ObjectEvent>
+      <ObjectEvent>
+        <eventTime>2026-10-01T08:00:00.000-04:00</eventTime>
+        <eventTimeZoneOffset>-04:00</eventTimeZoneOffset>
+        <epcList>
+          <epc>urn:epc:id:sgtin:039998.0030330.C20001</epc>
+        </epcList>
+        <action>ADD</action>
+        <bizStep>urn:epcglobal:cbv:bizstep:commissioning</bizStep>
+        <disposition>urn:epcglobal:cbv:disp:active</disposition>
+        <readPoint><id>urn:epc:id:sgln:0614141.00001.0</id></readPoint>
+        <extension>
+          <ilmd>
+            <cbvmda:lotNumber>LOTC2</cbvmda:lotNumber>
+            <cbvmda:itemExpirationDate>2029-01-15</cbvmda:itemExpirationDate>
+          </ilmd>
+        </extension>
+      </ObjectEvent>
+      <AggregationEvent>
+        <eventTime>2026-11-09T16:30:00.000-05:00</eventTime>
+        <eventTimeZoneOffset>-05:00</eventTimeZoneOffset>
+        <parentID>urn:epc:id:sscc:0614141.1000000002</parentID>
+        <childEPCs>
+          <epc>urn:epc:id:sgtin:0399999.010101.A20001</epc>
+          <epc>urn:epc:id:sgtin:0399999.010101.A20002</epc>
+          <epc>urn:epc:id:sgtin:0399999.010101.A20003</epc>
+          <epc>urn:epc:id:sgtin:0399999.002029.B20001</epc>
+          <epc>urn:epc:id:sgtin:0399999.002029.B20002</epc>
+          <epc>urn:epc:id:sgtin:0399999.002029.B20003</epc>
+          <epc>urn:epc:id:sgtin:0399999.002029.B20004</epc>
+          <epc>urn:epc:id:sgtin:039998.0030330.C20001</epc>
+        </childEPCs>
+        <action>ADD</action>
+        <bizStep>urn:epcglobal:cbv:bizstep:packing</bizStep>
+        <disposition>urn:epcglobal:cbv:disp:in_progress</disposition>
+        <readPoint><id>urn:epc:id:sgln:0614141.00000.0</id></readPoint>
+      </AggregationEvent>
+      <ObjectEvent>
+        <eventTime>2026-11-10T09:15:00.000-05:00</eventTime>
+        <eventTimeZoneOffset>-05:00</eventTimeZoneOffset>
+        <epcList>
+          <epc>urn:epc:id:sscc:0614141.1000000002</epc>
+        </epcList>
+        <action>OBSERVE</action>
+        <bizStep>urn:epcglobal:cbv:bizstep:shipping</bizStep>
+        <disposition>urn:epcglobal:cbv:disp:in_transit</disposition>
+        <readPoint><id>urn:epc:id:sgln:0614141.00000.0</id></readPoint>
+        <bizTransactionList>
+          <bizTransaction type="urn:epcglobal:cbv:btt:po">urn:epcglobal:cbv:bt:0614141000029:PO-1002</bizTransaction>
+          <bizTransaction type="urn:epcglobal:cbv:btt:desadv">urn:epcglobal:cbv:bt:0614141000005:ASN-70002</bizTransaction>
+        </bizTransactionList>
+        <extension>
+          <sourceList>
+            <source type="urn:epcglobal:cbv:sdt:owning_party">urn:epc:id:sgln:0614141.00000.0</source>
+            <source type="urn:epcglobal:cbv:sdt:location">urn:epc:id:sgln:0614141.00000.0</source>
+          </sourceList>
+          <destinationList>
+            <destination type="urn:epcglobal:cbv:sdt:owning_party">urn:epc:id:sgln:0614141.00002.0</destination>
+            <destination type="urn:epcglobal:cbv:sdt:location">urn:epc:id:sgln:0614141.00002.0</destination>
+          </destinationList>
+        </extension>
+      </ObjectEvent>
+    </EventList>
+  </EPCISBody>
+</epcis:EPCISDocument>

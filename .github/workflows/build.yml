@@ -1,0 +1,51 @@
+name: build
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+  workflow_dispatch:
+
+jobs:
+  build:
+    strategy:
+      fail-fast: false
+      matrix:
+        os: [ubuntu-latest, windows-latest]
+    runs-on: ${{ matrix.os }}
+
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-dotnet@v4
+        with:
+          dotnet-version: '10.0.x'
+
+      - name: Restore
+        run: dotnet restore
+
+      - name: Build
+        run: dotnet build --no-restore --configuration Release
+
+      - name: Test
+        run: dotnet test --no-build --configuration Release --logger "console;verbosity=normal"
+
+      - name: Run the demo against the sample files
+        shell: bash
+        run: |
+          run() { dotnet run --project src/DscsaBridge.Cli --configuration Release --no-build -- "$@"; }
+
+          run reconcile --invoice samples/clean/invoice-810.edi \
+                        --asn samples/clean/ship-notice-856.edi \
+                        --epcis samples/clean/shipment-epcis.xml
+
+          set +e
+          run reconcile --invoice samples/discrepancies/invoice-810.edi \
+                        --asn samples/discrepancies/ship-notice-856.edi \
+                        --epcis samples/discrepancies/shipment-epcis.xml
+          code=$?
+          set -e
+          echo "Exit code for the discrepancy sample: $code (expected 2)"
+          test "$code" -eq 2
+
+          run ack samples/clean/invoice-810.edi

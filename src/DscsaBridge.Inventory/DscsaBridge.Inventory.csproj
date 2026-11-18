@@ -1,0 +1,20 @@
+<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <RootNamespace>DscsaBridge.Inventory</RootNamespace>
+    <Description>A sample receiving and inventory store in SQLite, so the demo runs with no database server.</Description>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <ProjectReference Include="..\DscsaBridge.Core\DscsaBridge.Core.csproj" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <PackageReference Include="Microsoft.Data.Sqlite" Version="9.0.0" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <EmbeddedResource Include="schema.sqlite.sql" LogicalName="DscsaBridge.Inventory.schema.sqlite.sql" />
+  </ItemGroup>
+
+</Project>

@@ -1,0 +1,7 @@
+* text=auto
+
+# Keep EDI samples byte-for-byte: the ISA segment is fixed-width and must not gain carriage returns.
+*.edi -text
+
+*.sh text eol=lf
+*.ps1 text eol=crlf

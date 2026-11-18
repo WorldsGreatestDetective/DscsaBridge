@@ -1,0 +1,14 @@
+<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <OutputType>Exe</OutputType>
+    <RootNamespace>DscsaBridge.Cli</RootNamespace>
+    <AssemblyName>dscsa-bridge</AssemblyName>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <ProjectReference Include="..\DscsaBridge.Core\DscsaBridge.Core.csproj" />
+    <ProjectReference Include="..\DscsaBridge.Inventory\DscsaBridge.Inventory.csproj" />
+  </ItemGroup>
+
+</Project>
